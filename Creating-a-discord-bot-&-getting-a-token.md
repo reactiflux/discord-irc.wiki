@@ -8,7 +8,7 @@ Click "Create Application". On the next page scroll down until you see "Create a
 Now you can get your bot's token by using the "click to reveal" button in the App Bot User section.
 ![New Bot Page](http://i.imgur.com/xhKMUVU.png)
 ![Token](http://i.imgur.com/QwCmJJM.png)
-There's your token! Now it's time to invite your bot to your server! Don't worry about the bot being up and running for this next step. Replace `YOUR_CLIENT_ID_HERE` in this URL ```https://discordapp.com/oauth2/authorize?&client_id=YOUR_CLIENT_ID_HERE&scope=bot&permissions=0``` with the Client ID from the page above under App Details, then paste the link into your browser. It will give you a page that looks like this:
+There's your token! Now it's time to invite your bot to your server. Don't worry about the bot being up and running for this next step. Replace `YOUR_CLIENT_ID_HERE` in this URL ```https://discordapp.com/oauth2/authorize?&client_id=YOUR_CLIENT_ID_HERE&scope=bot&permissions=0``` with the Client ID from the page above under App Details, then paste the link into your browser. It will give you a page that looks like this:
 ![Authorize Bot](http://i.imgur.com/Ggwy0BP.png)
 Now select your server in the dropdown, then click "Authorize".
 ![Authorized](http://i.imgur.com/4cqNcs1.png)
