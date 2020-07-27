@@ -1,1 +1,1 @@
-Cool
+https://discord.gg/ERdseTG
