@@ -1,1 +1,1 @@
-https://discord.gg/ERdseTG
+https://discord.gg/ERdseTGs
