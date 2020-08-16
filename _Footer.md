@@ -1,1 +1,1 @@
-https://discord.gg/ERdseTGs
+https://discord.com/api/oauth2/authorize?client_id=744603710315036732&permissions=0&scope=bot
