@@ -35,6 +35,8 @@ Now it's time to invite your bot to your server! Don't worry about the bot being
 
 2. Head to the following URL, replacing `YOUR_CLIENT_ID_HERE` with the ID you grabbed above: `https://discord.com/oauth2/authorize?scope=bot&permissions=0&client_id=YOUR_CLIENT_ID_HERE`
 
+   ([more information can be found about this URL in Discord's developer docs](https://discord.com/developers/docs/topics/oauth2#bots))
+
 3. You'll be presented with a consent dialog, explaining what's necessary to attach the bot to your server. Please read this carefully, then select the right server from the dropdown, and click Authorize!
 
    ![The consent dialog provides some information about the application and you, and explains that you need "Manage Servers" permission to add the bot to a server](https://i.imgur.com/nK01E71.png)
