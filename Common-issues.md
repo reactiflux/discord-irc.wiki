@@ -10,4 +10,4 @@ A common error is trailing commas in objects or arrays: in JSON, the last elemen
 
 ## The bot ignores server-specific nicknames, always using the underlying account's username
 
-This seems to be an issue [with old versions of the bot](https://github.com/reactiflux/discord-irc/issues/569) (e.g. 2.6.1) – please upgrade to a newer version and see if it persists! [New releases can be found in GitHub's releases page](https://github.com/reactiflux/discord-irc/releases).
+This seems to be an issue [with old versions of the bot](https://github.com/reactiflux/discord-irc/issues/569) (e.g. 2.6.1) – please upgrade to a newer version and see if it persists! [New releases can be found in GitHub's releases page](https://github.com/reactiflux/discord-irc/releases). **Note**: Please perform a **clean** install, ensuring you uninstall all old versions of the bot to prevent any conflicts.
